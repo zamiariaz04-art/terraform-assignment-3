@@ -8,7 +8,7 @@ terraform {
 }
 
 provider "aws" {
-  region = "ap-south-1" # Mumbai
+  region = "ap-southeast-2" # Sydney
 }
 
 # Latest Amazon Linux 2023 AMI
